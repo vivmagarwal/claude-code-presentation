@@ -1,0 +1,43 @@
+# Presentation Configuration
+# Global settings for slides and branding
+
+# Presentation Metadata
+presentation:
+  title: "The Darren Hardy Success Blueprint"
+  subtitle: "Transforming Your Life Through Compound Actions"
+  author: "Generated with Claude Code AI + Slidev"
+  theme: "corporate_blue"
+  transition: "slide-left"
+
+# Brand Settings
+branding:
+  logo:
+    path: "/darren-hardy-logo.png"
+    position: "top-left"
+    size: "w-24 h-auto"
+    opacity: "0.8"
+
+  watermark:
+    enabled: true
+    text: "Generated with Claude Code + Slidev"
+    position: "bottom-right"
+    opacity: "0.6"
+
+# Layout Settings
+layout:
+  default_background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+  slide_padding: "4rem"
+  content_max_width: "900px"
+
+# Navigation
+navigation:
+  show_progress: true
+  show_slide_numbers: true
+  keyboard_shortcuts: true
+  presenter_mode: true
+
+# Export Settings
+export:
+  formats: ["pdf", "png", "spa"]
+  quality: "high"
+  include_notes: true

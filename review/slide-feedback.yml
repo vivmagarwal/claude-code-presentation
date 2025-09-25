@@ -1,0 +1,146 @@
+# Slide Content Review & Feedback System
+# Edit content, suggest changes, and track revisions
+
+# Slide 1: Title Slide
+slide_01:
+  title: "The Darren Hardy Success Blueprint"
+  subtitle: "Transforming Your Life Through Compound Actions"
+  status: "approved"
+  feedback: []
+
+  content_edits:
+    title_suggestions:
+      - "The Darren Hardy Success System"
+      - "Master Success with Darren Hardy"
+
+    subtitle_suggestions:
+      - "Building Extraordinary Results Through Daily Actions"
+      - "The Science of Compound Success"
+
+  image_strategy:
+    background: "gradient"
+    logo: "darren-hardy-logo.png"
+    additional_images: []
+
+# Slide 2: Who Is Darren Hardy
+slide_02:
+  title: "Who Is Darren Hardy?"
+  layout: "image-right"
+  status: "needs_review"
+
+  content:
+    main_points:
+      - "Former Publisher SUCCESS Magazine"
+      - "NY Times Bestselling Author"
+      - "Mentored by Jim Rohn"
+      - "Success Mentor to Millions"
+      - "25+ Years Personal Development"
+
+    quote: "Success is a process, not an event"
+
+  feedback:
+    - reviewer: "user"
+      comment: "Consider adding specific book titles"
+      priority: "medium"
+
+    - reviewer: "user"
+      comment: "Maybe include publication years"
+      priority: "low"
+
+  content_edits:
+    suggested_additions:
+      - "Author of 'The Compound Effect' (2010)"
+      - "Entrepreneur Network Partner"
+
+    alternative_quotes:
+      - "Small smart choices lead to radical differences"
+      - "Success is the result of daily disciplines"
+
+  image_strategy:
+    main_image: "success-mindset.png"
+    style: "professional headshot"
+    alternatives:
+      - "corporate portrait with SUCCESS magazine"
+      - "speaking at conference"
+
+# Slide 3: The Compound Effect
+slide_03:
+  title: "The Compound Effect"
+  layout: "center"
+  status: "approved"
+
+  content:
+    main_message: "1% Better Daily = 37x Better Yearly"
+    key_points:
+      - "Small Choices: Tiny decisions compound over time"
+      - "Consistency: Daily habits beat occasional heroics"
+      - "Time: Success is patience in practice"
+
+  feedback: []
+
+  image_strategy:
+    main_image: "compound-effect-chart.png"
+    style: "growth visualization"
+    required_elements:
+      - "exponential curve"
+      - "1% improvement data"
+      - "corporate color scheme"
+
+# Slide 4: Personal Responsibility
+slide_04:
+  title: "100% Personal Responsibility"
+  layout: "two-cols"
+  status: "pending_image"
+
+  content:
+    section_title: "The Ownership Mindset"
+    bullet_points:
+      - "Take Complete ownership your life"
+      - "No victims only volunteers"
+      - "Your choices create circumstances"
+      - "Stop blaming start claiming"
+      - "Victim or victor you choose"
+
+    quote: "You alone are responsible for what you do, don't do, or how you respond to what's done to you."
+
+  feedback:
+    - reviewer: "user"
+      comment: "Grammar fix needed: 'Take Complete ownership OF your life'"
+      priority: "high"
+
+  content_edits:
+    corrections:
+      - original: "Take Complete ownership your life"
+        corrected: "Take Complete ownership OF your life"
+
+  image_strategy:
+    main_image: "responsibility-chart.png"
+    style: "decision tree diagram"
+    concept: "victim vs victor mindset paths"
+
+# Global Feedback Settings
+feedback_system:
+  review_stages:
+    - "draft"
+    - "needs_review"
+    - "pending_image"
+    - "approved"
+    - "published"
+
+  priority_levels:
+    high: "critical issues that must be fixed"
+    medium: "improvements that should be considered"
+    low: "nice-to-have suggestions"
+
+  reviewer_roles:
+    - "user"          # Content owner
+    - "design"        # Visual design feedback
+    - "technical"     # Technical implementation
+    - "stakeholder"   # Business stakeholders
+
+# Content Guidelines
+content_rules:
+  max_words_per_bullet: 6
+  max_bullets_per_slide: 6
+  recommended_slide_count: "10-15"
+  speaker_notes_required: true

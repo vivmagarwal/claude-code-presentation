@@ -1,0 +1,95 @@
+# Color Theme Guidelines
+# Professional color schemes and usage guidelines
+
+# Default Theme: Corporate Blue
+default_theme:
+  name: "corporate_blue"
+  primary: "#667eea"      # Purple-blue
+  secondary: "#764ba2"    # Deep purple
+  accent: "#f59e0b"       # Orange
+  success: "#10b981"      # Green
+  warning: "#f59e0b"      # Amber
+  error: "#ef4444"        # Red
+  neutral: "#6b7280"      # Gray
+
+  # Background gradients
+  background:
+    main: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    light: "linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%)"
+    card: "rgba(255, 255, 255, 0.1)"
+
+  # Text colors
+  text:
+    primary: "#ffffff"
+    secondary: "rgba(255, 255, 255, 0.8)"
+    muted: "rgba(255, 255, 255, 0.6)"
+    on_light: "#1f2937"
+
+# Alternative Themes
+themes:
+  tech_green:
+    name: "tech_green"
+    primary: "#059669"      # Emerald
+    secondary: "#064e3b"    # Dark emerald
+    accent: "#f59e0b"       # Orange
+    background:
+      main: "linear-gradient(135deg, #059669 0%, #064e3b 100%)"
+
+  warm_sunset:
+    name: "warm_sunset"
+    primary: "#ea580c"      # Orange
+    secondary: "#dc2626"    # Red
+    accent: "#facc15"       # Yellow
+    background:
+      main: "linear-gradient(135deg, #ea580c 0%, #dc2626 100%)"
+
+  professional_navy:
+    name: "professional_navy"
+    primary: "#1e40af"      # Blue
+    secondary: "#1e3a8a"    # Dark blue
+    accent: "#10b981"       # Green
+    background:
+      main: "linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%)"
+
+# Usage Guidelines
+usage_rules:
+  primary_color:
+    use_for: ["main headings", "brand elements", "call-to-action buttons"]
+    avoid: ["body text", "backgrounds"]
+
+  secondary_color:
+    use_for: ["subheadings", "secondary elements", "gradients"]
+    combine_with: ["primary", "neutral"]
+
+  accent_color:
+    use_for: ["highlights", "important callouts", "interactive elements"]
+    limit: "maximum 10% of slide content"
+
+  neutral_color:
+    use_for: ["body text", "borders", "subtle elements"]
+    variants: ["light", "medium", "dark"]
+
+# Accessibility
+accessibility:
+  contrast_ratios:
+    normal_text: "4.5:1 minimum"
+    large_text: "3:1 minimum"
+    interactive: "4.5:1 minimum"
+
+  color_blind_friendly:
+    avoid: ["red-green only combinations", "color-only information"]
+    include: ["patterns", "shapes", "labels"]
+
+# Brand Integration
+brand_colors:
+  extract_from_logo: true
+  complement_brand: true
+  maintain_consistency: true
+
+# Color Psychology
+psychology:
+  blue: "trust, professionalism, stability"
+  green: "growth, success, harmony"
+  orange: "energy, enthusiasm, creativity"
+  purple: "luxury, innovation, wisdom"
+  red: "urgency, passion, power"

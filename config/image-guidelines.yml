@@ -1,0 +1,88 @@
+# Image Generation Guidelines
+# Professional standards for AI-generated presentation images
+
+# Image Categories and Specifications
+image_types:
+  hero_images:
+    dimensions: "1920x1080"
+    format: "jpg"
+    style: "professional photography, corporate, high-quality"
+    lighting: "soft professional lighting, even exposure"
+    composition: "rule of thirds, balanced, clean background"
+
+  portraits:
+    dimensions: "400x600"
+    format: "png"
+    style: "professional headshot, corporate attire"
+    lighting: "studio lighting, soft shadows"
+    background: "clean, neutral, slightly blurred"
+
+  infographics:
+    dimensions: "800x600"
+    format: "png"
+    style: "modern minimalist design, clean lines"
+    elements: "clear typography, geometric shapes, professional icons"
+    background: "transparent or gradient matching theme"
+
+  diagrams:
+    dimensions: "600x400"
+    format: "png"
+    style: "business diagram, flowchart style"
+    elements: "arrows, boxes, clear labeling"
+    colors: "corporate color scheme only"
+
+  icons:
+    dimensions: "200x200"
+    format: "png"
+    style: "minimalist, line art or filled"
+    background: "transparent"
+    consistency: "same style throughout presentation"
+
+# Quality Standards
+quality:
+  resolution: "high_resolution"
+  compression: "optimized for web (under 100KB each)"
+  clarity: "sharp, crisp edges, no pixelation"
+  consistency: "matching style across all images"
+
+# Prompt Construction Templates
+prompt_templates:
+  corporate_scene: |
+    Professional {subject} in corporate environment,
+    modern office setting, clean business attire,
+    soft professional lighting, neutral background,
+    corporate photography style, high quality
+
+  infographic: |
+    Professional infographic showing {concept},
+    {color_scheme} color scheme, clean modern design,
+    minimalist style, business visualization,
+    clear typography, geometric elements
+
+  diagram: |
+    Business diagram illustrating {process},
+    flowchart style, modern corporate design,
+    {color_scheme} colors, clear arrows and connections,
+    professional infographic style
+
+  conceptual: |
+    Professional visualization of {concept},
+    modern abstract style, {color_scheme} gradient,
+    clean geometric design, business illustration,
+    minimalist approach
+
+# Image Sourcing Priority
+sourcing_priority:
+  1: "AI generation using prompt templates"
+  2: "Professional stock photos (Unsplash/Pexels)"
+  3: "Custom illustrations matching brand"
+
+# File Organization
+file_structure:
+  logos: "public/logos/"
+  backgrounds: "public/backgrounds/"
+  content_images: "public/images/"
+  icons: "public/icons/"
+
+naming_convention: "{slide-number}-{image-type}-{description}.{ext}"
+# Examples: 03-diagram-compound-effect.png, 07-portrait-success-mindset.jpg

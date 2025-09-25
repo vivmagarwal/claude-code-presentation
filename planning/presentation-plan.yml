@@ -1,0 +1,314 @@
+# 📋 Human-Friendly Presentation Planning
+# Edit this file to plan your slides, then generate slides.md automatically
+
+# Basic Information
+presentation_info:
+  title: "The Darren Hardy Success Blueprint"
+  subtitle: "Transforming Your Life Through Compound Actions"
+  topic: "Personal development and success principles"
+  audience: "Business professionals and entrepreneurs"
+  duration: "30 minutes"
+  presenter_notes: "Focus on actionable takeaways and real-world applications"
+
+# Slide Planning
+slides:
+  # Slide 1: Title/Opening
+  slide_01:
+    type: "title_slide"
+    title: "The Darren Hardy Success Blueprint"
+    subtitle: "Transforming Your Life Through Compound Actions"
+
+    layout_explanation: "Clean title slide with prominent branding"
+
+    visual_strategy:
+      background: "Corporate blue gradient to establish professional tone"
+      logo: "Darren Hardy logo in top-left corner"
+      call_to_action: "Interactive 'Start Your Transformation Journey' button"
+
+    human_notes: "Set expectation for transformation and practical success principles"
+
+  # Slide 2: Speaker Introduction
+  slide_02:
+    type: "bio_slide"
+    title: "Who Is Darren Hardy?"
+    subtitle: "The Success Mentor"
+
+    layout_explanation: "Split layout - content left, professional image right"
+
+    content:
+      main_points:
+        - "Former Publisher of SUCCESS Magazine"
+        - "NY Times Bestselling Author"
+        - "Mentored by Jim Rohn (success legend)"
+        - "Success Mentor to Millions"
+        - "25+ Years in Personal Development"
+
+      key_quote: "Success is a process, not an event"
+
+    visual_strategy:
+      background: "Lighter gradient for content readability"
+      main_image: "Professional headshot - confident, approachable business style"
+      image_style: "Corporate photography, soft lighting, neutral background"
+
+    human_notes: "Establish credibility and authority - Darren's not just theory, he's proven results"
+
+  # Slide 3: Core Concept
+  slide_03:
+    type: "concept_slide"
+    title: "The Compound Effect"
+    subtitle: "Small Actions, Massive Results"
+
+    layout_explanation: "Center-focused with big impact number and supporting points"
+
+    content:
+      hero_stat: "1% Better Daily = 37x Better Yearly"
+      supporting_points:
+        - "Small Choices: Tiny decisions compound over time"
+        - "Consistency: Daily habits beat occasional heroics"
+        - "Time: Success is patience in practice"
+
+    visual_strategy:
+      background: "Full corporate gradient for impact"
+      supporting_visual: "Growth chart showing exponential compound effect"
+      chart_style: "Clean business infographic, blue/orange color scheme"
+
+    human_notes: "This is THE core concept - make it memorable and visual"
+
+  # Slide 4: Responsibility Principle
+  slide_04:
+    type: "principle_slide"
+    title: "100% Personal Responsibility"
+    subtitle: "The Ownership Mindset"
+
+    layout_explanation: "Two-column layout - principles left, visual diagram right"
+
+    content:
+      main_points:
+        - "Take Complete ownership OF your life"
+        - "No victims, only volunteers"
+        - "Your choices create your circumstances"
+        - "Stop blaming, start claiming"
+        - "Victim or victor - you choose"
+
+      power_quote: "You alone are responsible for what you do, don't do, or how you respond to what's done to you."
+
+    visual_strategy:
+      background: "Professional gradient"
+      diagram: "Choice point visualization - two paths (victim vs victor)"
+      diagram_style: "Decision tree, corporate colors, clear labeling"
+
+    human_notes: "Tough love moment - people need to own their results completely"
+
+  # Slide 5: Success Formula
+  slide_05:
+    type: "formula_slide"
+    title: "The Success Formula"
+    subtitle: "Mathematical Certainty"
+
+    layout_explanation: "Center formula with supporting principle cards below"
+
+    content:
+      main_formula: "Right Choices + Consistency + Time = Results"
+      principle_cards:
+        - title: "Focus Process Not Outcomes"
+          description: "Control what you can control"
+        - title: "Daily Disciplines Compound"
+          description: "Like interest in your success account"
+        - title: "Small Hinges Swing Big Doors"
+          description: "Tiny changes create massive results"
+        - title: "Boring Builds Fortunes"
+          description: "Success isn't glamorous—it's systematic"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      layout: "Formula prominent at top, 4 cards in 2x2 grid"
+      card_style: "Glass morphism effect, different accent colors per card"
+
+    human_notes: "Give people the exact recipe for success - make it feel achievable"
+
+  # Slide 6: Habits System
+  slide_06:
+    type: "system_slide"
+    title: "Master Your Habits"
+    subtitle: "The Habit Formation System"
+
+    layout_explanation: "Image left (habit wheel), content and steps right"
+
+    content:
+      core_concepts:
+        - "We are creatures of habit"
+        - "Change habits, change your life"
+        - "21 days to form habits"
+        - "90 days to install permanently"
+        - "Track everything that matters"
+
+      action_steps:
+        - "Start Small - One habit at a time"
+        - "Stack Habits - Link to existing routines"
+        - "Measure Daily - What gets tracked improves"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      main_visual: "Circular habit wheel showing daily routine cycle"
+      wheel_style: "6-8 key habits, connecting lines, minimalist design"
+
+    human_notes: "Practical implementation - give people the system to actually change"
+
+  # Slide 7: Goal Achievement
+  slide_07:
+    type: "methodology_slide"
+    title: "Goal Achievement System"
+    subtitle: "The SMART-ER Method"
+
+    layout_explanation: "Two columns - methodology left, component breakdown right"
+
+    content:
+      key_principles:
+        - "Clarity of vision drives action"
+        - "Write goals with deadlines"
+        - "Review daily, adjust quarterly"
+        - "Massive action creates momentum"
+        - "Measure what you treasure"
+
+      smart_er_components:
+        - "Specific & Measurable: Clear target with numbers"
+        - "Achievable & Relevant: Challenging but possible"
+        - "Time-bound: Deadline creates urgency"
+        - "Exciting & Reviewed: Emotionally compelling"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      component_cards: "4 gradient cards for SMART-ER components"
+      card_colors: "Blue to purple, green to blue, orange to red, purple to pink"
+
+    human_notes: "Upgrade traditional SMART goals - add emotion and review systems"
+
+  # Slide 8: Leadership Principles
+  slide_08:
+    type: "principles_slide"
+    title: "Leadership That Inspires"
+    subtitle: "Influence Through Service"
+
+    layout_explanation: "Center title with 2x2 grid of leadership principles"
+
+    content:
+      leadership_principles:
+        - title: "Influence Through Example"
+          description: "Your actions speak louder than words"
+        - title: "Serve Others First"
+          description: "Add value before expecting value"
+        - title: "Build Authentic Relationships"
+          description: "Trust is the foundation of influence"
+        - title: "Communication Is Leadership"
+          description: "Master the art of inspiring others"
+
+      signature_quote: "Leadership is not about being in charge. It's about taking care of those in your charge."
+
+    visual_strategy:
+      background: "Corporate gradient"
+      card_layout: "2x2 grid, glass morphism cards"
+      card_colors: "Blue, green, orange, purple accents"
+
+    human_notes: "Leadership as service - different from traditional power-based leadership"
+
+  # Slide 9: Daily Success Habits
+  slide_09:
+    type: "practical_slide"
+    title: "Daily Success Habits"
+    subtitle: "The 5 AM Success Club"
+
+    layout_explanation: "Content left, inspirational morning image right"
+
+    content:
+      morning_habits:
+        - "Morning routine sets your daily tone"
+        - "Read 30 minutes for daily growth"
+        - "Exercise body and mind regularly"
+        - "Practice gratitude and daily appreciation"
+        - "Plan tomorrow tonight for preparation"
+
+      call_to_action: "The Miracle Morning: Win the morning, win the day"
+      success_tip: "Your first hour determines your day's energy and focus"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      main_image: "Peaceful sunrise scene with person meditating/exercising"
+      image_style: "Warm orange/blue tones, inspirational, motivational lifestyle"
+
+    human_notes: "Make it practical - give specific daily actions people can start tomorrow"
+
+  # Slide 10: Call to Action
+  slide_10:
+    type: "action_slide"
+    title: "Your Success Starts NOW"
+    subtitle: "The Time Is NOW"
+
+    layout_explanation: "Big headline with 2x2 action steps grid"
+
+    content:
+      action_steps:
+        - title: "Start With ONE Small Change"
+          description: "Pick one habit and master it"
+        - title: "Track Your Progress Daily"
+          description: "Measure what you want to improve"
+        - title: "Find Accountability Partner"
+          description: "Success loves company"
+        - title: "Commit to Consistency"
+          description: "Over intensity, every time"
+
+      main_cta: "Begin Your Transformation Today"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      headline_style: "Rainbow gradient text effect for impact"
+      action_cards: "2x2 grid, different accent colors per card"
+      cta_button: "Large gradient button, hover effects"
+
+    human_notes: "Create urgency but make it feel achievable - specific first steps"
+
+  # Slide 11: Thank You/Resources
+  slide_11:
+    type: "closing_slide"
+    title: "Thank You"
+    subtitle: "Questions & Discussion"
+
+    layout_explanation: "Clean closing with resources and contact info"
+
+    content:
+      closing_message: "Continue your success journey at:"
+      resources:
+        - "📚 DarrenHardy.com"
+        - "📖 'The Compound Effect' Book"
+        - "🎧 'Darren Daily' Podcast"
+
+      attribution: "Presentation created with Claude Code AI + Slidev"
+
+    visual_strategy:
+      background: "Corporate gradient"
+      layout: "Center-aligned, clean and simple"
+      resource_icons: "Emoji icons for visual interest"
+
+    human_notes: "Leave them with clear next steps to continue the journey"
+
+# Global Visual Strategy
+global_visual_guidelines:
+  color_scheme: "Corporate blue theme with orange accents"
+  logo_treatment: "Darren Hardy logo on every slide, consistent positioning"
+  typography: "Professional hierarchy, max 6 bullets per slide"
+  image_style: "High-quality, professional, consistent corporate aesthetic"
+  transition_style: "Smooth slide-left transitions"
+
+# Content Guidelines
+content_rules:
+  max_words_per_bullet: 6
+  max_bullets_per_slide: 6
+  speaker_notes: "Include practical implementation tips"
+  quote_style: "Bold, memorable, actionable"
+
+# Review Checklist
+review_focus:
+  - "Does each slide have ONE clear message?"
+  - "Are bullet points actionable, not just informational?"
+  - "Do visuals support and enhance the content?"
+  - "Is the progression logical and building momentum?"
+  - "Does it end with clear, specific action steps?"

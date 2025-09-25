@@ -1,0 +1,101 @@
+# Brand Settings and Common Elements
+# Centralized branding for consistent presentation design
+
+# Logo Configuration
+logo:
+  primary:
+    path: "/darren-hardy-logo.png"
+    alt_text: "Darren Hardy Logo"
+    position:
+      x: "left-4"        # Tailwind positioning
+      y: "top-4"
+    size: "w-24 h-auto"   # Tailwind sizing
+    opacity: "opacity-80"
+    show_on_slides: "all"  # Options: all, first_only, except_first
+
+  favicon:
+    path: "/favicon.ico"
+    sizes: "32x32"
+
+# Background Settings
+backgrounds:
+  default:
+    type: "gradient"
+    value: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    class: "bg-gradient-to-br from-blue-500 to-purple-600"
+
+  slide_specific:
+    title_slide:
+      type: "gradient"
+      value: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+
+    content_slides:
+      type: "gradient"
+      value: "linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%)"
+
+    closing_slide:
+      type: "image"
+      value: "/backgrounds/success-journey.jpg"
+      overlay: "rgba(102, 126, 234, 0.7)"
+
+# Watermark/Attribution
+watermark:
+  enabled: true
+  text: "Generated with Claude Code + Slidev"
+  position:
+    x: "right-6"
+    y: "bottom-6"
+  style: "text-sm opacity-60"
+  show_on: "all"  # Options: all, last_only, none
+
+# Navigation Style
+navigation:
+  style: "modern"  # Options: modern, minimal, classic
+  position: "bottom"  # Options: bottom, top, side
+  show_progress: true
+  show_slide_numbers: true
+  format: "{current} / {total}"
+
+# Slide Transitions
+transitions:
+  default: "slide-left"
+  options:
+    - "slide-left"
+    - "slide-right"
+    - "fade"
+    - "zoom"
+  duration: "300ms"
+
+# Footer/Header Templates
+templates:
+  header:
+    enabled: false
+    content: ""
+    style: ""
+
+  footer:
+    enabled: true
+    content: |
+      <div class="absolute bottom-4 right-4 text-sm opacity-60">
+        {{watermark.text}}
+      </div>
+    style: "text-white"
+
+# Brand Colors for UI Elements
+ui_colors:
+  primary_button: "bg-blue-600 hover:bg-blue-700"
+  secondary_button: "bg-purple-600 hover:bg-purple-700"
+  accent_button: "bg-orange-500 hover:bg-orange-600"
+  navigation: "text-white/80 hover:text-white"
+
+# Responsive Settings
+responsive:
+  mobile:
+    logo_size: "w-16 h-auto"
+    font_scale: 0.8
+  tablet:
+    logo_size: "w-20 h-auto"
+    font_scale: 0.9
+  desktop:
+    logo_size: "w-24 h-auto"
+    font_scale: 1.0
