@@ -1,18 +1,131 @@
-[
-  {
-    "slide": "02",
-    "title": "Who Is Darren Hardy?",
-    "description": "Professional headshot - confident, approachable business style",
-    "style": "Corporate photography, soft lighting, neutral background",
-    "layout_context": "Split layout - content left, professional image right",
-    "human_notes": "Establish credibility and authority - Darren's not just theory, he's proven results"
+{
+  "presentation_metadata": {
+    "title": "The Darren Hardy Success Blueprint",
+    "theme": "Corporate professional with blue-purple gradient",
+    "brand_colors": ["#667eea", "#764ba2", "#f59e0b"],
+    "style_guide": "Professional corporate photography and clean business infographics",
+    "total_images_needed": 7
   },
-  {
-    "slide": "09",
-    "title": "Daily Success Habits",
-    "description": "Peaceful sunrise scene with person meditating/exercising",
-    "style": "Warm orange/blue tones, inspirational, motivational lifestyle",
-    "layout_context": "Content left, inspirational morning image right",
-    "human_notes": "Make it practical - give specific daily actions people can start tomorrow"
+
+  "image_prompts": [
+    {
+      "slide_number": "02",
+      "image_type": "portrait",
+      "filename": "02-portrait-darren-hardy.jpg",
+      "dimensions": "400x600",
+      "purpose": "Professional speaker introduction",
+      "ai_prompt": "Professional corporate headshot of a confident middle-aged businessman, wearing a dark business suit and tie, friendly but authoritative expression, soft professional studio lighting, neutral gray background slightly blurred, corporate photography style, high quality, clean composition, trustworthy demeanor, success mentor appearance",
+      "placement": "Right side of slide, split-screen layout",
+      "context": "Establishing credibility and personal connection for Darren Hardy as success mentor"
+    },
+
+    {
+      "slide_number": "03",
+      "image_type": "infographic",
+      "filename": "03-diagram-compound-effect.png",
+      "dimensions": "800x600",
+      "purpose": "Visualizing compound effect growth",
+      "ai_prompt": "Clean business infographic showing exponential growth curve, starting small and growing dramatically over time, corporate blue to purple gradient colors (#667eea to #764ba2), minimalist design, clear data visualization, growth chart with smooth ascending curve, professional business style, white background, subtle grid lines, orange accent color (#f59e0b) for highlights",
+      "placement": "Bottom center of slide, supporting the main concept",
+      "context": "Demonstrating the mathematical power of 1% daily improvement compounding over time"
+    },
+
+    {
+      "slide_number": "04",
+      "image_type": "diagram",
+      "filename": "04-diagram-choice-point.png",
+      "dimensions": "600x400",
+      "purpose": "Decision tree showing victim vs victor mindset",
+      "ai_prompt": "Professional business diagram showing a decision tree with two paths, clean flowchart style, corporate colors (#667eea, #764ba2, #f59e0b), one path labeled 'Victim Mindset' leading downward with negative outcomes, another path labeled 'Victor Mindset' leading upward with positive outcomes, modern infographic design, clear arrows and connections, minimalist business visualization, white background",
+      "placement": "Right side of slide, supporting responsibility principle",
+      "context": "Illustrating the critical choice point between victim and victor mindsets"
+    },
+
+    {
+      "slide_number": "06",
+      "image_type": "diagram",
+      "filename": "06-diagram-habit-wheel.png",
+      "dimensions": "600x400",
+      "purpose": "Circular habit formation system visualization",
+      "ai_prompt": "Circular habit wheel diagram showing daily routine cycle, 6-8 interconnected habits arranged in a circle with connecting lines, corporate blue and purple color scheme (#667eea, #764ba2), minimalist design, clean typography, modern business infographic style, habits like 'Morning Exercise', 'Daily Reading', 'Goal Review', 'Gratitude Practice', connected with smooth flowing arrows, professional visualization",
+      "placement": "Left side of slide, demonstrating systematic approach",
+      "context": "Showing how daily habits interconnect to create a systematic success routine"
+    },
+
+    {
+      "slide_number": "09",
+      "image_type": "lifestyle",
+      "filename": "09-lifestyle-morning-success.jpg",
+      "dimensions": "400x500",
+      "purpose": "Inspirational morning success imagery",
+      "ai_prompt": "Peaceful sunrise scene with silhouette of person in workout clothes doing morning exercise or meditation, warm orange and blue tones matching the corporate gradient, inspirational early morning atmosphere, soft lighting, motivational lifestyle photography, person on a hill or balcony overlooking landscape, serene and powerful mood, high quality professional photography, success and achievement theme",
+      "placement": "Right side of slide, creating aspirational feeling",
+      "context": "Reinforcing the 5 AM Success Club and morning routine concepts"
+    },
+
+    {
+      "slide_number": "00",
+      "image_type": "logo",
+      "filename": "darren-hardy-logo.png",
+      "dimensions": "200x100",
+      "purpose": "Brand logo for consistent placement",
+      "ai_prompt": "Professional business logo design for 'Darren Hardy', clean modern typography, corporate blue color (#667eea), minimal and sophisticated design, transparent background, high quality vector style, professional brand identity, suitable for top-left corner placement on presentation slides",
+      "placement": "Top-left corner of every slide",
+      "context": "Consistent branding throughout presentation"
+    },
+
+    {
+      "slide_number": "background",
+      "image_type": "pattern",
+      "filename": "corporate-gradient-overlay.png",
+      "dimensions": "1920x1080",
+      "purpose": "Subtle texture overlay for depth",
+      "ai_prompt": "Subtle geometric pattern overlay for corporate presentations, very light opacity, professional business texture, clean lines and minimal geometric shapes, compatible with blue-purple gradient background (#667eea to #764ba2), sophisticated corporate design element, suitable for presentation backgrounds",
+      "placement": "Background overlay for enhanced visual depth",
+      "context": "Adding subtle professional texture to maintain visual interest"
+    }
+  ],
+
+  "image_generation_strategy": {
+    "consistency_guidelines": {
+      "color_palette": "All images must use corporate blue (#667eea), purple (#764ba2), and orange (#f59e0b) accent colors",
+      "style_uniformity": "Professional corporate aesthetic throughout, clean minimalist design",
+      "quality_standard": "High resolution, crisp edges, professional photography/illustration quality"
+    },
+
+    "contextual_intelligence": {
+      "audience_consideration": "Business professionals expect polished, credible visuals that enhance authority",
+      "content_alignment": "Each image directly supports the slide's core message and enhances understanding",
+      "emotional_resonance": "Images create aspiration and motivation while maintaining professional credibility"
+    },
+
+    "technical_specifications": {
+      "file_formats": "PNG for diagrams/logos (transparency), JPG for photography",
+      "optimization": "Web-optimized under 100KB each for fast loading",
+      "accessibility": "High contrast ratios, descriptive alt text provided",
+      "responsive_design": "Images scale appropriately across device sizes"
+    }
+  },
+
+  "implementation_notes": {
+    "ai_generation_tools": [
+      "DALL-E 3 or Midjourney for photography and lifestyle images",
+      "Canva AI or Figma for business diagrams and infographics",
+      "Adobe Firefly for logo and brand elements"
+    ],
+
+    "fallback_strategy": {
+      "stock_photos": "Unsplash or Pexels for professional photography if AI generation unavailable",
+      "diagram_tools": "Lucidchart or Draw.io for business diagrams",
+      "icon_libraries": "Heroicons or Phosphor for consistent iconography"
+    },
+
+    "quality_checklist": [
+      "Does the image enhance the slide's core message?",
+      "Is the style consistent with corporate brand guidelines?",
+      "Does it maintain professional credibility?",
+      "Is the image accessible and high-contrast?",
+      "Does it create the intended emotional response?"
+    ]
   }
-]
+}

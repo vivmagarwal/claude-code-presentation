@@ -5,17 +5,14 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "slidev build",
     "dev": "slidev --open",
+    "build": "slidev build",
     "export": "slidev export",
-    "plan": "node scripts/convert-plan-to-slides.js",
-    "generate": "node scripts/generate-presentation.js",
-    "start": "npm run plan && npm run dev"
+    "preview": "slidev --port 3030"
   },
   "dependencies": {
     "@slidev/cli": "^52.2.4",
-    "@slidev/theme-default": "latest",
-    "js-yaml": "^4.1.0"
+    "@slidev/theme-default": "latest"
   },
   "devDependencies": {
     "@iconify-json/carbon": "^1.1.36",
